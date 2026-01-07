@@ -1,0 +1,8 @@
+# Environments
+.env
+
+# Secrets
+/.streamlit 
+
+# Langgraph API
+/.langgraph_api 
