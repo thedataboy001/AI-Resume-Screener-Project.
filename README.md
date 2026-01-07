@@ -1,7 +1,7 @@
 
 # AI Resume Screener
 
-A lightweight tool that compares a candidate resume against a job description, produces a compatibility score, and — when appropriate — generates a tailored cover letter.
+A lightweight tool that compares a candidate resume against a job description, produces a compatibility score, and, when appropriate, generates a tailored cover letter.
 
 **Key idea:** the system semantically compares the resume and job description to compute a compatibility score; if the score meets a threshold, it can produce a concise, targeted cover letter using an LLM.
 
@@ -26,7 +26,11 @@ pip install -r requirements.txt
 Run the demo UI:
 
 ```
-streamlit run streamlit_app.py
+uvicorn src.app:app --reload --port 8000 
+```
+
+```
+streamlit run streamlit_app.py --server.port 8501
 ```
 
 By default the app reads sample inputs from the `file/` folder: place a job description in `file/job_description.txt` and a resume in `file/resume_text.txt`, then use the UI to run the comparison.
@@ -53,5 +57,4 @@ By default the app reads sample inputs from the `file/` folder: place a job desc
 Improvements are welcome. Open an issue or submit a PR with focused changes.
 
 ## License
-This project is provided as-is. Add your preferred license file if you plan to redistribute.
-
+This project is provided as-is. Add your preferred license file if you plan to redistribute. 
