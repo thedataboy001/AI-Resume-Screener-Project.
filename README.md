@@ -57,4 +57,6 @@ By default the app reads sample inputs from the `file/` folder: place a job desc
 Improvements are welcome. Open an issue or submit a PR with focused changes.
 
 ## License
-This project is provided as-is. Add your preferred license file if you plan to redistribute. 
+This project is licensed under the MIT License — see [LICENSE](LICENSE) for the full text.
+
+Copyright (c) 2026 Stephen Elufisan (Thedataboy)
